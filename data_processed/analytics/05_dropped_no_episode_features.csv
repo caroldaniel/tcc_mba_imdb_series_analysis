@@ -1,0 +1,35 @@
+tconst,titleType,primaryTitle,originalTitle,startYear,endYear,is_ongoing,runtimeMinutes,genres,genre_count,averageRating,numVotes,episode_count,season_count,min_episode_count,max_episode_count,avg_episode_count,episode_merge_status
+tt10308752,tvSeries,Fairytale,Peri Masali,2008,2008.0,0,,['Fantasy'],1,8.4,3095.0,,,,,,left_only
+tt10631726,tvSeries,3 Adam,3 Adam,2013,2017.0,0,120.0,['Talk-Show'],1,5.2,4318.0,,,,,,left_only
+tt11101140,tvSeries,Nerdrotic,Nerdrotic,2016,,1,,"['Comedy', 'Talk-Show']",2,5.8,1045.0,,,,,,left_only
+tt11629848,tvSeries,Funny Show,Khande Bazar,2011,,1,,['Comedy'],1,6.3,2970.0,,,,,,left_only
+tt12011442,tvMiniSeries,Burn the Witch,Burn the Witch,2020,2020.0,0,63.0,"['Animation', 'Fantasy']",2,6.7,1760.0,,,,,,left_only
+tt15267458,tvSeries,Dream of Chang'An,Yu Jun Ge,2021,,1,45.0,"['Drama', 'History', 'Romance']",3,6.8,1059.0,,,,,,left_only
+tt1685407,tvSeries,Black Butler II,Kuroshitsuji II,2010,2011.0,0,,"['Action', 'Animation', 'Comedy']",3,7.3,2958.0,,,,,,left_only
+tt2134343,tvSeries,The Chef,Ashpaz Bashi,2009,2010.0,0,,"['Comedy', 'Drama', 'Romance']",3,5.4,1342.0,,,,,,left_only
+tt22020734,tvSeries,Shabab Al Bomb,Shabab Al Bomb,2012,,1,,['Adventure'],1,7.0,1589.0,,,,,,left_only
+tt26787804,tvSeries,Empati,Empati,2022,,1,90.0,['Reality-TV'],1,8.6,1326.0,,,,,,left_only
+tt30326381,tvSeries,The Braxton's: The First Family,The Braxton's: The First Family,2023,,1,429.0,['Drama'],1,9.2,1100.0,,,,,,left_only
+tt35747039,tvSeries,Sammelanam,Sammelanam,2025,,1,182.0,"['Comedy', 'Romance']",2,7.7,2039.0,,,,,,left_only
+tt3605154,tvSeries,Pezhman,Pezhman,2012,2013.0,0,,"['Comedy', 'Sport']",2,6.2,2793.0,,,,,,left_only
+tt36106686,tvMiniSeries,Spark Me Tenderly,Spark Me Tenderly,2025,2025.0,0,,['Drama'],1,8.3,3282.0,,,,,,left_only
+tt36290634,tvMiniSeries,Bride for Lucifer,Bride for Lucifer,2025,2025.0,0,,"['Drama', 'Fantasy']",2,8.3,1075.0,,,,,,left_only
+tt36712846,tvMiniSeries,Taboo Match,Taboo Match,2025,2025.0,0,,"['Drama', 'Romance', 'Sport']",3,8.3,1020.0,,,,,,left_only
+tt36713340,tvMiniSeries,Wicked Game,Wicked Game,2025,2025.0,0,,"['Action', 'Drama', 'Romance']",3,7.5,1808.0,,,,,,left_only
+tt36813860,tvMiniSeries,The Shy Beauty and the Billionaire Beast,The Shy Beauty and the Billionaire Beast,2025,2025.0,0,,['Drama'],1,8.4,1879.0,,,,,,left_only
+tt37151144,tvMiniSeries,Too Young to Want Her Professor,Too Young to Want Her Professor,2025,2025.0,0,,"['Drama', 'Romance']",2,8.3,2657.0,,,,,,left_only
+tt37180766,tvMiniSeries,Brace Face Betty,Brace Face Betty,2025,2025.0,0,,['Romance'],1,7.7,1388.0,,,,,,left_only
+tt37250098,tvMiniSeries,I Became My CEO's Darkest Secret,I Became My CEO's Darkest Secret,2025,2025.0,0,,"['Action', 'Drama']",2,8.4,5243.0,,,,,,left_only
+tt37266331,tvMiniSeries,Sold to the Possessive Mafia Boss,Sold to the Possessive Mafia Boss,2025,2025.0,0,,['Romance'],1,8.5,2598.0,,,,,,left_only
+tt37605086,tvMiniSeries,My Billionaire Boss Claimed Me as His Prize,My Billionaire Boss Claimed Me as His Prize,2025,2025.0,0,,['Drama'],1,8.0,1098.0,,,,,,left_only
+tt3809284,tvSeries,Altindagli,Altindagli,2013,2013.0,0,90.0,['Drama'],1,1.5,1091.0,,,,,,left_only
+tt38108746,tvMiniSeries,Ice and Flame,Ice and Flame,2025,,1,,"['Drama', 'Romance', 'Sport']",3,8.1,1520.0,,,,,,left_only
+tt38354924,tvMiniSeries,Bigg Balls,Bigg Balls,2025,,1,,[],0,8.1,1270.0,,,,,,left_only
+tt38933883,tvMiniSeries,Chained by Her Love,Chained by Her Love,2025,2025.0,0,,"['Drama', 'Romance', 'Thriller']",3,8.1,1768.0,,,,,,left_only
+tt3911580,tvMiniSeries,The Adventures of BoOzy' OS,BoOzy' OS,2009,,1,,"['Action', 'Adventure', 'Animation']",3,8.6,1514.0,,,,,,left_only
+tt39460434,tvSeries,Shabad: Reet aur Riwaaz,Shabad: Reet aur Riwaaz,2026,,1,,"['Comedy', 'Drama', 'Family']",3,7.4,5483.0,,,,,,left_only
+tt41366593,tvSeries,The Snowy Mountains Challenge,The Snowy Mountains Challenge,2026,2026.0,0,60.0,"['Adventure', 'Drama', 'Game-Show']",3,6.6,8214.0,,,,,,left_only
+tt6217954,tvSeries,White Status,Vaziat Sefid,2011,2012.0,0,90.0,"['Drama', 'Romance', 'War']",3,7.6,2289.0,,,,,,left_only
+tt8063874,tvSeries,Below the Belt,Below the Belt,2018,,1,,['Talk-Show'],1,1.6,1126.0,,,,,,left_only
+tt8960548,tvSeries,O Ses Türkiye,O Ses Türkiye,2011,,1,100.0,"['Game-Show', 'Music', 'Reality-TV']",3,4.6,5205.0,,,,,,left_only
+tt9002164,tvSeries,BB Ki Vines,BB Ki Vines,2015,,1,,['Comedy'],1,9.2,11905.0,,,,,,left_only

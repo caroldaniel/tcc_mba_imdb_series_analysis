@@ -1,0 +1,237 @@
+tconst,titleType,primaryTitle,originalTitle,startYear,endYear,is_ongoing,runtimeMinutes,genres,genre_count,averageRating,numVotes,episode_count,season_count,min_episode_count,max_episode_count,avg_episode_count,tmdb_id,tmdb_name,tmdb_original_language,tmdb_spoken_languages,tmdb_origin_country,tmdb_status_match,tmdb_error,tmdb_merge_status
+tt10116578,tvSeries,Call Me Kevin,Call Me Kevin,2016,,1,,['Comedy'],1,9.4,1957.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt10167284,tvSeries,Forky Asks a Question,Forky Asks a Question,2019,2020.0,0,3.0,"['Animation', 'Comedy', 'Family']",3,6.6,3122.0,10.0,1.0,10.0,10.0,10.0,,,,,,not_found,,both
+tt10498322,tvSeries,Minecraft: Story Mode,Minecraft: Story Mode,2016,2025.0,0,,"['Adventure', 'Animation', 'Comedy']",3,6.8,1700.0,13.0,2.0,5.0,8.0,6.5,,,,,,not_found,,both
+tt10575714,tvMiniSeries,Thief and Police,Dozd Va Police,2012,2012.0,0,,"['Comedy', 'Crime', 'Drama']",3,6.5,4399.0,25.0,1.0,25.0,25.0,25.0,,,,,,not_found,,both
+tt10680606,tvSeries,Minecraft Epic,Minecraft Epic,2019,2020.0,0,,"['Action', 'Adventure', 'Comedy']",3,9.4,4096.0,59.0,4.0,8.0,30.0,14.75,,,,,,not_found,,both
+tt10709628,tvMiniSeries,Astartes,Astartes,2018,,1,,"['Action', 'Animation', 'Fantasy']",3,9.2,2382.0,6.0,2.0,1.0,5.0,3.0,,,,,,not_found,,both
+tt10956014,tvSeries,Baalveer Returns,Baalveer Returns,2019,2021.0,0,22.0,['Fantasy'],1,4.2,1323.0,354.0,1.0,354.0,354.0,354.0,,,,,,not_found,,both
+tt11070216,tvSeries,Dirin Dirin,Dirin Dirin,2015,,1,,"['Animation', 'Comedy']",2,8.3,18729.0,15.0,1.0,15.0,15.0,15.0,,,,,,not_found,,both
+tt1121628,tvSeries,Power Rangers Jungle Fury,Power Rangers Jungle Fury,2008,2008.0,0,22.0,"['Action', 'Adventure', 'Drama']",3,6.8,2629.0,32.0,1.0,32.0,32.0,32.0,,,,,,not_found,,both
+tt11225622,tvSeries,Stranger Things: Spotlight,Stranger Things: Spotlight,2018,2018.0,0,,['Talk-Show'],1,8.8,3368.0,8.0,1.0,8.0,8.0,8.0,,,,,,not_found,,both
+tt11263770,tvSeries,Genis Açi,Genis Açi,2019,2019.0,0,,['Talk-Show'],1,8.6,3554.0,11.0,1.0,11.0,11.0,11.0,,,,,,not_found,,both
+tt11289784,tvSeries,Unus Annus,Unus Annus,2019,2020.0,0,,"['Comedy', 'Reality-TV']",2,9.4,1826.0,368.0,1.0,368.0,368.0,368.0,,,,,,not_found,,both
+tt11290116,tvSeries,Pink Is In,Pink Is In,2021,,1,,['Comedy'],1,5.0,1247.0,12.0,1.0,12.0,12.0,12.0,,,,,,not_found,,both
+tt11400108,tvSeries,The Heart,Del,2019,2020.0,0,50.0,"['Drama', 'Romance']",2,2.0,1528.0,40.0,3.0,12.0,15.0,13.33,,,,,,not_found,,both
+tt11460508,tvSeries,The Suspicions of Mr Whicher,The Suspicions of Mr Whicher,2011,2014.0,0,95.0,"['Crime', 'Drama', 'Mystery']",3,7.6,1631.0,4.0,1.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt11554102,tvSeries,The Critical Drinker,The Critical Drinker,2012,,1,,"['Comedy', 'Talk-Show']",2,6.6,1514.0,27.0,10.0,1.0,11.0,2.7,,,,,,not_found,,both
+tt1178714,tvMiniSeries,Beijing 2008: Games of the XXIX Olympiad,Beijing 2008: Games of the XXIX Olympiad,2008,2008.0,0,51.0,['Sport'],1,8.0,1261.0,20.0,1.0,20.0,20.0,20.0,,,,,,not_found,,both
+tt1192431,tvMiniSeries,We Are from the Future,My iz budushchego,2008,2008.0,0,43.0,"['Action', 'Drama', 'Fantasy']",3,6.6,4316.0,4.0,1.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt12164342,tvSeries,Dhar Mann,Dhar Mann,2018,,1,,"['Comedy', 'Drama', 'Family']",3,4.1,1625.0,1060.0,20.0,2.0,122.0,53.0,,,,,,not_found,,both
+tt12228334,tvSeries,The Prince,The Prince,2020,2020.0,0,,['Drama'],1,6.7,1155.0,30.0,1.0,30.0,30.0,30.0,,,,,,not_found,,both
+tt1234506,tvSeries,Fred,Fred,2008,2014.0,0,,['Comedy'],1,1.8,1875.0,45.0,5.0,2.0,14.0,9.0,,,,,,not_found,,both
+tt12360292,tvSeries,Power Rangers Dino Fury,Power Rangers Dino Fury,2021,2022.0,0,21.0,"['Action', 'Adventure', 'Comedy']",3,6.5,1342.0,44.0,2.0,22.0,22.0,22.0,,,,,,not_found,,both
+tt12423408,tvSeries,In Search of the Automatic House,Em Busca da Casa Automática,2013,,1,,"['Action', 'Adventure', 'Comedy']",3,9.4,3132.0,394.0,14.0,1.0,53.0,28.14,,,,,,not_found,,both
+tt12511606,tvSeries,1pm Daily Update,1pm Daily Update,2020,,1,,['News'],1,9.2,1836.0,26.0,5.0,1.0,11.0,5.2,,,,,,not_found,,both
+tt12728950,tvSeries,The Wake-Up Call with Pritan Ambroase,The Wake-Up Call with Pritan Ambroase,2020,,1,,['Talk-Show'],1,6.2,1716.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt12745644,tvSeries,Plandemic,Plandemic,2020,,1,99.0,"['Biography', 'Crime', 'Documentary']",3,6.0,1987.0,2.0,1.0,2.0,2.0,2.0,,,,,,not_found,,both
+tt1289763,tvSeries,Son Bahar,Son Bahar,2008,2008.0,0,90.0,"['Drama', 'Romance']",2,3.6,1793.0,45.0,2.0,6.0,39.0,22.5,,,,,,not_found,,both
+tt1304612,tvSeries,Power Rangers RPM,Power Rangers RPM,2009,2009.0,0,22.0,"['Action', 'Adventure', 'Comedy']",3,6.7,2410.0,32.0,1.0,32.0,32.0,32.0,,,,,,not_found,,both
+tt13153838,tvSeries,Qué Chulada!,Qué Chulada!,2020,,1,60.0,['Talk-Show'],1,1.1,1021.0,400.0,1.0,400.0,400.0,400.0,,,,,,not_found,,both
+tt13207736,tvSeries,Monster,Monster,2022,,1,60.0,"['Biography', 'Crime', 'Drama']",3,7.7,222423.0,30.0,4.0,3.0,10.0,7.5,,,,,,not_found,,both
+tt1338724,tvMiniSeries,Battlestar Galactica: The Face of the Enemy,Battlestar Galactica: The Face of the Enemy,2008,2009.0,0,3.0,"['Drama', 'Sci-Fi', 'Short']",3,7.5,4066.0,10.0,1.0,10.0,10.0,10.0,,,,,,not_found,,both
+tt13562778,tvMiniSeries,Radio,Radio,2020,2020.0,0,60.0,"['Mystery', 'Thriller']",2,7.7,1145.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt1384816,tvSeries,Mater's Tall Tales,Mater's Tall Tales,2008,2012.0,0,36.0,"['Adventure', 'Animation', 'Comedy']",3,6.8,5078.0,11.0,1.0,11.0,11.0,11.0,,,,,,not_found,,both
+tt13906272,tvSeries,Re: ZERO - Starting Life in Another World (Re-Edit),Re:Zero kara Hajimeru Isekai Seikatsu,2016,2020.0,0,,"['Adventure', 'Animation', 'Fantasy']",3,8.6,2909.0,13.0,1.0,13.0,13.0,13.0,,,,,,not_found,,both
+tt14050960,tvMiniSeries,Mr. Queen: The Bamboo Forest,Cheolinwanghoo: Daenamusup,2021,2021.0,0,10.0,"['Comedy', 'Romance', 'Short']",3,8.4,1994.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt14144308,tvSeries,The Women's War,The Women's War,2021,,1,43.0,['Drama'],1,8.2,1188.0,10.0,1.0,10.0,10.0,10.0,,,,,,not_found,,both
+tt14302056,tvSeries,Funny Brothers,Funny Brothers,2021,,1,,"['Comedy', 'Drama', 'Family']",3,6.8,1613.0,10.0,1.0,10.0,10.0,10.0,,,,,,not_found,,both
+tt14376166,tvSeries,Relic,Zirkhaki,2020,,1,41.0,"['Adventure', 'Comedy', 'Drama']",3,6.2,1077.0,64.0,4.0,14.0,19.0,16.0,,,,,,not_found,,both
+tt14401604,tvSeries,Gutfeld!,Gutfeld!,2021,2026.0,0,60.0,"['Comedy', 'Talk-Show']",2,6.3,2066.0,1230.0,6.0,70.0,247.0,205.0,,,,,,not_found,,both
+tt14779088,tvSeries,The Walten Files,The Walten Files,2020,,1,19.0,"['Animation', 'Crime', 'Drama']",3,8.4,1089.0,12.0,2.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt14887068,tvMiniSeries,Who Killed Jessica?,Who Killed Jessica?,2021,,1,,['Comedy'],1,8.5,9376.0,2.0,1.0,2.0,2.0,2.0,,,,,,not_found,,both
+tt14986406,tvSeries,Bleach: Thousand-Year Blood War,Bleach: Sennen Kessen-hen,2022,,1,24.0,"['Action', 'Adventure', 'Animation']",3,9.0,75105.0,41.0,4.0,1.0,14.0,10.25,,,,,,not_found,,both
+tt15335782,tvMiniSeries,Cocoon,Cocoon,2021,2021.0,0,35.0,['Drama'],1,8.2,7532.0,3.0,1.0,3.0,3.0,3.0,,,,,,not_found,,both
+tt1534184,tvSeries,InuYasha: The Final Act,Inuyasha Kanketsu-hen,2009,2010.0,0,24.0,"['Action', 'Adventure', 'Animation']",3,8.4,4067.0,26.0,1.0,26.0,26.0,26.0,,,,,,not_found,,both
+tt15402976,tvSeries,Untold,Untold,2021,,1,,"['Biography', 'Crime', 'Documentary']",3,7.2,9890.0,27.0,6.0,3.0,7.0,4.5,,,,,,not_found,,both
+tt1561773,tvSeries,Equals Three,Equals Three,2009,2016.0,0,,['Comedy'],1,7.5,1795.0,170.0,5.0,2.0,106.0,34.0,,,,,,not_found,,both
+tt15672294,tvSeries,Crazy Love,Keureiji reobeu,2022,2022.0,0,70.0,"['Comedy', 'Drama', 'Romance']",3,7.3,2456.0,16.0,1.0,16.0,16.0,16.0,,,,,,not_found,,both
+tt1598754,tvMiniSeries,24: Live Another Day,24: Live Another Day,2014,2014.0,0,46.0,"['Action', 'Crime', 'Drama']",3,8.3,48009.0,12.0,1.0,12.0,12.0,12.0,,,,,,not_found,,both
+tt1606487,tvSeries,Ms. Vampy,Ms. Vampy,2009,,1,5.0,"['Comedy', 'Fantasy', 'Horror']",3,7.3,1057.0,4.0,1.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt16266226,tvSeries,Bidurbhai,Bidurbhai,2021,,1,19.0,['Comedy'],1,8.3,4546.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt16492574,tvSeries,The Mandela Catalogue,The Mandela Catalogue,2021,,1,,"['Horror', 'Mystery']",2,8.0,1035.0,19.0,2.0,7.0,12.0,9.5,,,,,,not_found,,both
+tt16867040,tvMiniSeries,Cunk on Earth,Cunk on Earth,2022,2022.0,0,30.0,['Comedy'],1,8.1,30805.0,5.0,1.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt1704503,tvSeries,Power Rangers Samurai,Power Rangers Samurai,2011,2012.0,0,22.0,"['Action', 'Adventure', 'Comedy']",3,5.4,3404.0,46.0,2.0,22.0,24.0,23.0,,,,,,not_found,,both
+tt1821229,tvSeries,The Being Frank Show,The Being Frank Show,2010,,1,,['Talk-Show'],1,5.4,6746.0,79.0,6.0,1.0,31.0,13.17,,,,,,not_found,,both
+tt18412104,tvSeries,The Comments Section with Reagan Conrad,The Comments Section,2022,,1,,"['Comedy', 'News', 'Talk-Show']",3,6.3,1078.0,74.0,1.0,74.0,74.0,74.0,,,,,,not_found,,both
+tt1843546,tvSeries,Kolah Ghermezi 88,Kolah Ghermezi 88,2009,,1,40.0,"['Comedy', 'Family']",2,8.1,2633.0,16.0,1.0,16.0,16.0,16.0,,,,,,not_found,,both
+tt1857425,tvSeries,Saint Seiya: The Hades Chapter - Elysion,Seinto Seiya: Meio Hades Elysion-hen,2008,,1,25.0,"['Action', 'Adventure', 'Animation']",3,8.1,1329.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt1861312,tvMiniSeries,Doctor Who: Space and Time,Doctor Who: Space and Time,2011,2011.0,0,8.0,"['Comedy', 'Sci-Fi', 'Short']",3,8.3,1688.0,2.0,1.0,2.0,2.0,2.0,,,,,,not_found,,both
+tt1948541,tvSeries,Broad City,Broad City,2010,2011.0,0,,"['Comedy', 'Short']",2,8.6,3751.0,25.0,2.0,7.0,18.0,12.5,,,,,,not_found,,both
+tt19865778,tvSeries,Nirmal Pathak Ki Ghar Wapsi,Nirmal Pathak Ki Ghar Wapsi,2022,,1,40.0,"['Drama', 'Family']",2,8.3,2198.0,5.0,1.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt1992744,tvSeries,Fighting Spirit: New Challenger,Hajime no Ippo: New Challenger,2009,2009.0,0,,"['Action', 'Animation', 'Comedy']",3,8.8,4616.0,26.0,1.0,26.0,26.0,26.0,,,,,,not_found,,both
+tt2033193,tvSeries,A Very Potter Musical,A Very Potter Musical,2009,2009.0,0,166.0,"['Comedy', 'Musical']",2,8.8,3340.0,23.0,2.0,9.0,14.0,11.5,,,,,,not_found,,both
+tt20560384,tvSeries,The Hidden Lives of Pets,The Hidden Lives of Pets,2022,2022.0,0,30.0,['Documentary'],1,7.2,1142.0,4.0,1.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt2070768,tvMiniSeries,Palme,Palme,2012,2013.0,0,103.0,"['Biography', 'Documentary', 'History']",3,7.6,1558.0,3.0,1.0,3.0,3.0,3.0,,,,,,not_found,,both
+tt2104011,tvMiniSeries,Darker Than Black: Gaiden,Darker Than Black - Kuro no Kieyakusha: Gaiden,2010,2010.0,0,97.0,"['Action', 'Animation', 'Drama']",3,7.7,1872.0,4.0,1.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt2110659,tvSeries,De'ah Da'iah,De'ah Da'iah,2008,2010.0,0,,"['Comedy', 'Family', 'Fantasy']",3,9.4,1267.0,57.0,2.0,27.0,30.0,28.5,,,,,,not_found,,both
+tt2113148,tvMiniSeries,Arne Dahl: Misterioso,Arne Dahl: Misterioso,2011,2011.0,0,,"['Crime', 'Drama', 'Mystery']",3,6.8,1843.0,2.0,1.0,2.0,2.0,2.0,,,,,,not_found,,both
+tt2113149,tvMiniSeries,Arne Dahl: Bad Blood,Arne Dahl: Ont blod,2012,2012.0,0,180.0,"['Crime', 'Drama']",2,6.9,1317.0,2.0,1.0,2.0,2.0,2.0,,,,,,not_found,,both
+tt21209936,tvSeries,Sassy the Sasquatch,Sassy the Sasquatch,2022,2022.0,0,,"['Adventure', 'Animation', 'Comedy']",3,9.2,1379.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt2125638,tvSeries,Teens React,Teens React,2011,,1,,"['Comedy', 'Reality-TV', 'Short']",3,5.5,1189.0,96.0,2.0,25.0,71.0,48.0,,,,,,not_found,,both
+tt2178501,tvMiniSeries,Nisemonogatari,Nisemonogatari,2012,2012.0,0,25.0,"['Animation', 'Comedy', 'Drama']",3,7.6,3667.0,11.0,1.0,11.0,11.0,11.0,,,,,,not_found,,both
+tt2192477,tvSeries,Naji Attallah's Squad,Naji Attallah's Squad,2012,2012.0,0,,"['Adventure', 'Comedy', 'Crime']",3,6.8,2201.0,30.0,1.0,30.0,30.0,30.0,,,,,,not_found,,both
+tt21964626,tvSeries,Entrapped,Entrapped,2022,,1,45.0,"['Crime', 'Drama', 'Mystery']",3,7.0,4470.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt2219106,tvMiniSeries,Arne Dahl: Europa Blues,Arne Dahl: Europa Blues,2012,2012.0,0,180.0,"['Crime', 'Drama', 'Mystery']",3,7.3,1102.0,2.0,1.0,2.0,2.0,2.0,,,,,,not_found,,both
+tt2236126,tvSeries,Power Rangers Megaforce,Power Rangers Megaforce,2013,2014.0,0,24.0,"['Action', 'Adventure', 'Family']",3,5.6,2429.0,42.0,2.0,20.0,22.0,21.0,,,,,,not_found,,both
+tt2257218,tvSeries,The Dark Knight Retires,The Dark Knight Retires,2013,,1,,['Comedy'],1,4.4,1219.0,8.0,1.0,8.0,8.0,8.0,,,,,,not_found,,both
+tt22804760,tvSeries,The Clown,The Clown,2022,,1,,"['Animation', 'Horror']",2,8.3,7919.0,5.0,1.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt2317751,tvSeries,Indian Premier League,Indian Premier League,2008,,1,,['Sport'],1,7.9,2501.0,1204.0,19.0,25.0,77.0,63.37,,,,,,not_found,,both
+tt2327804,tvSeries,Kids React,Kids React,2010,,1,6.0,"['Comedy', 'Reality-TV', 'Short']",3,5.0,1074.0,230.0,11.0,1.0,41.0,20.91,,,,,,not_found,,both
+tt2341806,tvSeries,To Love-Ru - Darkness,To Love-Ru - Darkness,2012,2017.0,0,25.0,"['Animation', 'Comedy', 'Drama']",3,7.0,1350.0,36.0,3.0,10.0,14.0,12.0,,,,,,not_found,,both
+tt2344689,tvSeries,Kolah Ghermezi 90,Kolah Ghermezi 90,2011,,1,,"['Comedy', 'Family']",2,8.5,5751.0,15.0,1.0,15.0,15.0,15.0,,,,,,not_found,,both
+tt2361190,tvMiniSeries,Pond Life,Pond Life,2012,2012.0,0,5.0,"['Comedy', 'Sci-Fi', 'Short']",3,8.0,1334.0,5.0,1.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt2362231,tvSeries,JonTron,The JonTron Show,2010,,1,,['Comedy'],1,8.5,3552.0,143.0,6.0,8.0,54.0,23.83,,,,,,not_found,,both
+tt23728056,tvSeries,Kumite 1 Warrior Hunt,Kumite 1 Warrior Hunt,2023,,1,,[],0,7.5,2269.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt2374117,tvSeries,TableTop,TableTop,2012,2017.0,0,30.0,"['Comedy', 'Game-Show']",2,8.5,1196.0,81.0,4.0,20.0,21.0,20.25,,,,,,not_found,,both
+tt2387761,tvSeries,Breaking Bad: Original Minisodes,Breaking Bad: Original Minisodes,2009,2011.0,0,5.0,"['Comedy', 'Crime', 'Drama']",3,7.5,1912.0,17.0,3.0,2.0,10.0,5.67,,,,,,not_found,,both
+tt2559314,tvSeries,The Screen Junkies Show,The Screen Junkies Show,2011,,1,,['Comedy'],1,7.9,1679.0,366.0,10.0,1.0,68.0,36.6,,,,,,not_found,,both
+tt26081866,tvSeries,Last Stop Larrimah,Last Stop Larrimah,2023,2023.0,0,118.0,"['Crime', 'Documentary', 'Mystery']",3,7.1,2858.0,2.0,1.0,2.0,2.0,2.0,,,,,,not_found,,both
+tt2610260,tvSeries,Honest Trailers,Honest Trailers,2012,,1,7.0,['Comedy'],1,8.4,4821.0,640.0,15.0,13.0,52.0,42.67,,,,,,not_found,,both
+tt2621446,tvSeries,Star Trek: Renegades,Star Trek: Renegades,2015,2017.0,0,88.0,"['Action', 'Adventure', 'Sci-Fi']",3,4.9,3836.0,2.0,2.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt26259966,tvSeries,Modern Masters,Modern Masters: SS Rajamouli,2024,,1,,['Documentary'],1,7.4,6255.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt26732280,tvMiniSeries,Coat,Balto,2023,2023.0,0,,['Comedy'],1,8.1,2041.0,10.0,1.0,10.0,10.0,10.0,,,,,,not_found,,both
+tt27004349,tvSeries,Great Kills,Great Kills,2023,,1,,"['Comedy', 'Crime', 'Thriller']",3,8.6,3901.0,17.0,2.0,8.0,9.0,8.5,,,,,,not_found,,both
+tt27049903,tvSeries,Juzni vetar: Na granici,Juzni vetar: Na granici,2023,2023.0,0,45.0,"['Crime', 'Drama', 'Thriller']",3,7.0,1337.0,10.0,1.0,10.0,10.0,10.0,,,,,,not_found,,both
+tt2732442,tvSeries,Star Trek Continues,Star Trek Continues,2013,2017.0,0,45.0,"['Action', 'Adventure', 'Sci-Fi']",3,8.1,3888.0,11.0,1.0,11.0,11.0,11.0,,,,,,not_found,,both
+tt2765728,tvSeries,Otvorena vrata 2,Otvorena vrata 2,2013,,1,,['Comedy'],1,5.9,1873.0,36.0,3.0,10.0,16.0,12.0,,,,,,not_found,,both
+tt2810310,tvSeries,Game Grumps,Game Grumps,2012,,1,,['Comedy'],1,8.4,2043.0,1382.0,4.0,1.0,623.0,345.5,,,,,,not_found,,both
+tt2828960,tvMiniSeries,Gabriel Iglesias: Aloha Fluffy,Gabriel Iglesias: Aloha Fluffy,2013,2013.0,0,60.0,['Comedy'],1,8.0,1951.0,2.0,1.0,2.0,2.0,2.0,,,,,,not_found,,both
+tt2922300,tvSeries,Monogatari Series: Second Season,Monogatari Series: Second Season,2013,2013.0,0,25.0,"['Adventure', 'Animation', 'Comedy']",3,8.6,3764.0,26.0,1.0,26.0,26.0,26.0,,,,,,not_found,,both
+tt29361724,tvSeries,Desh Ka Dhoni,Desh Ka Dhoni,2023,,1,25.0,['Adventure'],1,8.3,3198.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt2955622,tvSeries,Chandragupta Maurya,Chandragupta Maurya,2011,2012.0,0,48.0,"['Biography', 'History']",2,9.2,1086.0,105.0,1.0,105.0,105.0,105.0,,,,,,not_found,,both
+tt29605443,tvMiniSeries,The Double Life of My Billionaire Husband,The Double Life of My Billionaire Husband,2023,2023.0,0,1.0,['Action'],1,6.6,2805.0,49.0,1.0,49.0,49.0,49.0,,,,,,not_found,,both
+tt29872951,tvSeries,Seoul Busters,Gangmaegang,2024,2024.0,0,45.0,"['Comedy', 'Crime', 'Drama']",3,8.0,1068.0,20.0,1.0,20.0,20.0,20.0,,,,,,not_found,,both
+tt30425533,tvMiniSeries,The Hateful Eight: Extended Version,The Hateful Eight: Extended Version,2019,2019.0,0,210.0,"['Drama', 'Mystery', 'Thriller']",3,8.4,8191.0,4.0,1.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt30820463,tvSeries,Oscar,Oskar,2024,,1,,"['Comedy', 'Game-Show', 'Reality-TV']",3,7.2,3098.0,24.0,6.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt31369068,tvSeries,Bi' Kahve 2 Sohbet,Bi' Kahve 2 Sohbet,2016,,1,,['Talk-Show'],1,8.3,6746.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt31558071,tvSeries,The Gaslight District,The Gaslight District,2025,,1,27.0,"['Action', 'Animation', 'Comedy']",3,8.0,1037.0,2.0,1.0,2.0,2.0,2.0,,,,,,not_found,,both
+tt31647174,tvMiniSeries,Coma,Coma,2024,2024.0,0,,"['Drama', 'Thriller']",2,6.6,1205.0,4.0,1.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt3189976,tvSeries,Gravity Falls Shorts,Gravity Falls Shorts,2013,2014.0,0,2.0,"['Adventure', 'Animation', 'Comedy']",3,8.3,3973.0,17.0,5.0,2.0,6.0,3.4,,,,,,not_found,,both
+tt31961473,tvSeries,Blank,Blank,2024,2024.0,0,,"['Drama', 'Romance']",2,8.2,3043.0,13.0,2.0,6.0,7.0,6.5,,,,,,not_found,,both
+tt31976454,tvMiniSeries,I Wish It Were You,I Wish It Were You,2024,,1,,['Romance'],1,7.4,1095.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt3198590,tvSeries,The Slow Mo Guys,The Slow Mo Guys,2010,,1,,['Documentary'],1,8.7,1008.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt32315359,tvSeries,Cumartesi-Pazar Surpriz,Cumartesi & Pazar Sürprizi,2016,,1,,['Talk-Show'],1,8.2,8220.0,3.0,1.0,3.0,3.0,3.0,,,,,,not_found,,both
+tt32407876,tvSeries,Limon Agaci,Limon Agaci,2008,2008.0,0,60.0,"['Comedy', 'Romance']",2,8.9,2099.0,10.0,1.0,10.0,10.0,10.0,,,,,,not_found,,both
+tt32982109,tvMiniSeries,The Divorced Billionaire Heiress,The Divorced Billionaire Heiress,2024,2024.0,0,,['Romance'],1,5.0,1097.0,75.0,1.0,75.0,75.0,75.0,,,,,,not_found,,both
+tt33054648,tvMiniSeries,Jack & Joker,Jack & Joker,2024,2025.0,0,,"['Action', 'Crime', 'Drama']",3,8.1,2284.0,13.0,1.0,13.0,13.0,13.0,,,,,,not_found,,both
+tt3322904,tvMiniSeries,Lego Marvel Super Heroes: Maximum Overload,Lego Marvel Super Heroes: Maximum Overload,2013,2013.0,0,22.0,"['Action', 'Adventure', 'Animation']",3,6.3,1824.0,5.0,1.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt33508743,tvSeries,Renkli Sayfalar,Renkli Sayfalar,2016,2017.0,0,,['Talk-Show'],1,8.2,3635.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt3385538,tvSeries,Initial D: Fifth Stage,Initial D: Fifth Stage,2012,2013.0,0,30.0,"['Action', 'Animation', 'Sport']",3,8.0,1323.0,14.0,1.0,14.0,14.0,14.0,,,,,,not_found,,both
+tt33992229,tvSeries,One Piece Log: Fish-Man Island Saga,One Piece Log: Fish-Man Island Saga,2024,2025.0,0,,"['Action', 'Adventure', 'Animation']",3,7.7,6472.0,21.0,1.0,21.0,21.0,21.0,,,,,,not_found,,both
+tt33998293,tvSeries,Karsilasmalar,Karsilasmalar,2024,,1,30.0,['Comedy'],1,7.5,1884.0,15.0,2.0,7.0,8.0,7.5,,,,,,not_found,,both
+tt3521854,tvSeries,Power Rangers Dino Charge,Power Rangers Dino Charge,2015,2016.0,0,21.0,"['Action', 'Adventure', 'Family']",3,6.6,2160.0,44.0,2.0,22.0,22.0,22.0,,,,,,not_found,,both
+tt35401682,tvSeries,Khadpanch,Khadpanch,2025,,1,,"['Crime', 'Drama', 'Mystery']",3,8.3,1034.0,7.0,1.0,7.0,7.0,7.0,,,,,,not_found,,both
+tt35459966,tvSeries,Knights of Guinevere,Knights of Guinevere,2025,,1,,"['Action', 'Adventure', 'Animation']",3,8.3,1405.0,2.0,1.0,2.0,2.0,2.0,,,,,,not_found,,both
+tt35499502,tvSeries,Dil Ko Rafu Karr Lei,Dil Ko Rafu Karr Lei,2024,,1,,"['Drama', 'Romance']",2,7.7,1095.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt3639888,tvSeries,Black Butler: Book of Circus,Kuroshitsuji: Book of Circus,2014,2014.0,0,24.0,"['Animation', 'Comedy', 'Crime']",3,8.1,2784.0,10.0,1.0,10.0,10.0,10.0,,,,,,not_found,,both
+tt36589039,tvMiniSeries,Engaged to the Enemy,Engaged to the Enemy,2025,2025.0,0,,"['Drama', 'Romance']",2,8.1,2231.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt36600023,tvSeries,Mayasabha: Rise of the Titans,Mayasabha: Rise of the Titans,2025,,1,,['Drama'],1,9.0,2766.0,9.0,1.0,9.0,9.0,9.0,,,,,,not_found,,both
+tt37070467,tvSeries,Sharma ji ki Shadi,Sharma ji ki Shadi,2024,2025.0,0,,['Comedy'],1,8.2,1789.0,5.0,1.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt37281767,tvMiniSeries,Young Elite,Young Elite,2025,2025.0,0,,['Romance'],1,8.1,1329.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt3748256,tvMiniSeries,Tales from Radiator Springs,Tales from Radiator Springs,2013,2017.0,0,5.0,"['Animation', 'Comedy', 'Family']",3,6.5,1198.0,5.0,1.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt3752978,tvMiniSeries,2014 FIFA World Cup Brazil,2014 FIFA World Cup Brazil,2014,2014.0,0,212.0,['Sport'],1,8.0,1039.0,64.0,5.0,2.0,48.0,12.8,,,,,,not_found,,both
+tt37539292,tvMiniSeries,Project D2O,Project D2o,2025,,1,50.0,"['Horror', 'Sci-Fi', 'Thriller']",3,8.1,1313.0,15.0,1.0,15.0,15.0,15.0,,,,,,not_found,,both
+tt3755578,tvSeries,PewDiePie,PewDiePie,2010,,1,,"['Comedy', 'Talk-Show']",2,7.1,3855.0,3.0,1.0,3.0,3.0,3.0,,,,,,not_found,,both
+tt37578217,tvSeries,Ling Cage S2,Ling Cage S2,2025,2025.0,0,,"['Adventure', 'Animation', 'Fantasy']",3,9.3,1577.0,12.0,1.0,12.0,12.0,12.0,,,,,,not_found,,both
+tt3787912,tvSeries,Best of the Worst,Best of the Worst,2013,,1,,"['Comedy', 'Talk-Show']",2,9.4,3943.0,152.0,14.0,2.0,15.0,10.86,,,,,,not_found,,both
+tt38268282,tvSeries,Steel Ball Run: JoJo's Bizarre Adventure,Steel Ball Run: JoJo's Bizarre Adventure,2026,,1,,"['Action', 'Adventure', 'Animation']",3,9.6,23516.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt38590339,tvSeries,Famous Last Words,Famous Last Words,2025,,1,,"['Documentary', 'Talk-Show']",2,8.9,1037.0,2.0,1.0,2.0,2.0,2.0,,,,,,not_found,,both
+tt38800561,tvMiniSeries,Dirty Scams,Dirty Scams,2025,,1,131.0,"['Crime', 'Thriller']",2,8.5,1305.0,5.0,1.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt3900908,tvSeries,Kaisa Yeh Ishq Hai... Ajab Sa Risk Hai,Kaisa Yeh Ishq Hai... Ajab Sa Risk Hai,2013,2014.0,0,,['Drama'],1,8.1,1334.0,252.0,2.0,126.0,126.0,126.0,,,,,,not_found,,both
+tt39098898,tvMiniSeries,I'm Her Most Dangerous Obsession,I'm Her Most Dangerous Obsession,2025,,1,,"['Action', 'Drama', 'Romance']",3,7.8,2498.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt3921820,tvMiniSeries,Les Synaudes,Les Synaudes,2010,,1,,"['Animation', 'Horror', 'Mystery']",3,8.7,1716.0,3.0,1.0,3.0,3.0,3.0,,,,,,not_found,,both
+tt39231511,tvSeries,Vinny Ki Kitaab,Vinny Ki Kitaab,2025,,1,,"['Drama', 'Romance']",2,7.2,1042.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt39239613,tvMiniSeries,"Her Heart, Held Hostage","Her Heart, Held Hostage",2025,,1,2.0,"['Action', 'Drama', 'Romance']",3,7.8,1108.0,52.0,1.0,52.0,52.0,52.0,,,,,,not_found,,both
+tt4057372,tvSeries,Sugarland,Sugarland,2019,,1,,"['Animation', 'Comedy', 'Family']",3,8.3,36212.0,32.0,1.0,32.0,32.0,32.0,,,,,,not_found,,both
+tt4093826,tvSeries,Twin Peaks,Twin Peaks,2017,2017.0,0,60.0,"['Crime', 'Drama', 'Horror']",3,8.5,89338.0,18.0,1.0,18.0,18.0,18.0,,,,,,not_found,,both
+tt4113712,tvMiniSeries,Nightwing: The Series,Nightwing: The Series,2014,2014.0,0,,"['Action', 'Sci-Fi']",2,7.0,1590.0,5.0,1.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt4150832,tvSeries,No Small Parts,No Small Parts,2014,,1,30.0,"['Biography', 'Documentary']",2,8.0,1393.0,342.0,9.0,2.0,71.0,38.0,,,,,,not_found,,both
+tt4202274,tvSeries,The Filthy Frank Show,The Filthy Frank Show,2011,2017.0,0,,"['Comedy', 'Short']",2,9.1,33841.0,184.0,7.0,6.0,68.0,26.29,,,,,,not_found,,both
+tt4213580,tvMiniSeries,Tsukimonogatari,Tsukimonogatari,2014,2014.0,0,22.0,"['Animation', 'Comedy', 'Fantasy']",3,7.5,2258.0,4.0,1.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt4218258,tvMiniSeries,Ray Donovan: Behind the Fix,Ray Donovan: Behind the Fix,2014,2014.0,0,,"['Crime', 'Drama']",2,8.3,3775.0,3.0,1.0,3.0,3.0,3.0,,,,,,not_found,,both
+tt4224144,tvSeries,Retail,Retail,2014,,1,,['Comedy'],1,6.7,1079.0,12.0,1.0,12.0,12.0,12.0,,,,,,not_found,,both
+tt4255166,tvSeries,American Horror Story FreakShow: Extra-Ordinary-Artists,American Horror Story FreakShow: Extra-Ordinary-Artists,2014,2014.0,0,4.0,['Documentary'],1,7.9,2303.0,7.0,2.0,2.0,5.0,3.5,,,,,,not_found,,both
+tt4453930,tvSeries,Screen Junkies Movie Fights,Screen Junkies Movie Fights,2014,,1,,['Talk-Show'],1,7.9,1027.0,232.0,10.0,4.0,27.0,23.2,,,,,,not_found,,both
+tt4497794,tvMiniSeries,The Last Ship Prequel: Dr. Scott's Video Journal,The Last Ship Prequel: Dr. Scott's Video Journal,2014,2018.0,0,,"['Action', 'Drama', 'Sci-Fi']",3,7.8,1270.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt4504724,tvSeries,Markiplier,Markiplier,2012,,1,,['Comedy'],1,8.1,1873.0,259.0,2.0,1.0,258.0,129.5,,,,,,not_found,,both
+tt4515326,tvSeries,Uff Yeh Nadaniyaan,Uff Yeh Nadaniyaan,2013,,1,23.0,['Comedy'],1,4.1,4940.0,401.0,2.0,1.0,400.0,200.5,,,,,,not_found,,both
+tt4547008,tvSeries,Game Theory,Game Theory,2011,2025.0,0,,"['Comedy', 'Talk-Show']",2,6.9,2254.0,733.0,15.0,19.0,87.0,48.87,,,,,,not_found,,both
+tt4553524,tvSeries,Laut Aao Trisha,Laut Aao Trisha,2014,2015.0,0,,['Crime'],1,8.1,1296.0,175.0,1.0,175.0,175.0,175.0,,,,,,not_found,,both
+tt4625362,tvSeries,Oye Jassie,Oye Jassie,2013,2014.0,0,,['Family'],1,8.5,1828.0,26.0,1.0,26.0,26.0,26.0,,,,,,not_found,,both
+tt4654002,tvSeries,The Needle Drop,The Needle Drop,2009,,1,,"['Comedy', 'Music', 'Talk-Show']",3,7.7,1080.0,171.0,4.0,1.0,168.0,42.75,,,,,,not_found,,both
+tt4658330,tvSeries,Three's a Pain,Three's a Pain,2016,,1,,['Comedy'],1,7.5,1893.0,10.0,2.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt4714470,tvMiniSeries,Gravebit,Gravebit,2015,,1,,['Horror'],1,5.3,1413.0,10.0,1.0,10.0,10.0,10.0,,,,,,not_found,,both
+tt4731466,tvSeries,Shark Tank,Shark Tank,2015,,1,,"['Game-Show', 'Reality-TV']",2,6.5,1667.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt4755410,tvSeries,Durarara!!x2,Durarara!!x2,2015,2016.0,0,24.0,"['Animation', 'Comedy', 'Crime']",3,7.7,2385.0,39.0,3.0,13.0,13.0,13.0,,,,,,not_found,,both
+tt4817038,tvSeries,Casey Neistat Vlog,Casey Neistat Vlog,2015,,1,,"['Documentary', 'Reality-TV']",2,9.1,1326.0,465.0,3.0,39.0,365.0,155.0,,,,,,not_found,,both
+tt4923738,tvSeries,The Devil's Game,The Devil's Game,2015,,1,45.0,"['Crime', 'Drama', 'Mystery']",3,7.5,1074.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt5095238,tvMiniSeries,Fear the Walking Dead: Flight 462,Fear the Walking Dead: Flight 462,2015,2016.0,0,1.0,"['Drama', 'Horror', 'Sci-Fi']",3,6.7,3751.0,16.0,1.0,16.0,16.0,16.0,,,,,,not_found,,both
+tt5106590,tvSeries,IMDb Originals,IMDb Originals,2015,,1,2.0,"['News', 'Short']",2,6.9,2102.0,473.0,9.0,7.0,123.0,52.56,,,,,,not_found,,both
+tt5189600,tvSeries,Jacksepticeye,Jacksepticeye,2012,,1,,['Comedy'],1,7.6,1114.0,86.0,3.0,1.0,68.0,28.67,,,,,,not_found,,both
+tt5274556,tvMiniSeries,Owarimonogatari,Owarimonogatari,2015,2017.0,0,24.0,"['Animation', 'Comedy', 'Fantasy']",3,8.4,2598.0,19.0,2.0,7.0,12.0,9.5,,,,,,not_found,,both
+tt5335606,tvSeries,Power Rangers Ninja Steel,Power Rangers Ninja Steel,2017,2018.0,0,21.0,"['Action', 'Adventure', 'Comedy']",3,5.7,1484.0,44.0,2.0,22.0,22.0,22.0,,,,,,not_found,,both
+tt5365760,tvSeries,Guldur Guldur Show,Güldür Güldür Show,2013,,1,105.0,['Comedy'],1,6.7,2602.0,227.0,14.0,2.0,38.0,16.21,,,,,,not_found,,both
+tt5483932,tvMiniSeries,Koyomimonogatari,Koyomimonogatari,2016,2016.0,0,14.0,"['Animation', 'Comedy', 'Drama']",3,7.1,1658.0,12.0,1.0,12.0,12.0,12.0,,,,,,not_found,,both
+tt5497534,tvSeries,Tokyo Ghoul: Root A,Tokyo Ghoul: Root A,2015,2015.0,0,24.0,"['Action', 'Animation', 'Drama']",3,7.5,20061.0,12.0,1.0,12.0,12.0,12.0,,,,,,not_found,,both
+tt5723284,tvSeries,I Hate Everything,I Hate Everything,2013,,1,,"['Comedy', 'Talk-Show']",2,8.2,3682.0,135.0,12.0,1.0,23.0,11.25,,,,,,not_found,,both
+tt5747554,tvSeries,Battle for Dream Island,Battle for Dream Island,2010,,1,20.0,"['Adventure', 'Animation', 'Comedy']",3,8.6,1700.0,117.0,6.0,2.0,30.0,19.5,,,,,,not_found,,both
+tt5763098,tvSeries,re:View,re:View,2016,,1,,"['Comedy', 'Talk-Show']",2,8.9,1812.0,146.0,11.0,6.0,18.0,13.27,,,,,,not_found,,both
+tt5848846,tvSeries,Sword Art Online Abridged,Sword Art Online Abridged,2013,,1,,"['Action', 'Animation', 'Comedy']",3,8.1,1441.0,19.0,2.0,8.0,11.0,9.5,,,,,,not_found,,both
+tt5897920,tvSeries,Your Movie Sucks,Your Movie Sucks,2010,,1,,"['Comedy', 'Talk-Show']",2,8.6,4221.0,511.0,16.0,1.0,82.0,31.94,,,,,,not_found,,both
+tt5987956,tvSeries,Blue Exorcist: Kyoto Saga,Ao no ekusoshisuto: Kyoto fujô ô-hen,2017,2017.0,0,24.0,"['Action', 'Animation', 'Drama']",3,7.3,3284.0,14.0,1.0,14.0,14.0,14.0,,,,,,not_found,,both
+tt6026132,tvSeries,Drama Alert,Drama Alert,2014,,1,,"['Comedy', 'Drama', 'News']",3,1.6,1018.0,14.0,2.0,5.0,9.0,7.0,,,,,,not_found,,both
+tt6084582,tvSeries,P.O.W. Bandi Yuddh Ke,P.O.W. Bandi Yuddh Ke,2016,2017.0,0,24.0,"['Drama', 'Thriller']",2,6.3,1459.0,110.0,1.0,110.0,110.0,110.0,,,,,,not_found,,both
+tt6098952,tvSeries,Chris Stuckmann Movie Reviews,Chris Stuckmann Movie Reviews,2011,2025.0,0,30.0,"['Comedy', 'Talk-Show']",2,8.2,1811.0,1443.0,13.0,64.0,156.0,111.0,,,,,,not_found,,both
+tt6101862,tvMiniSeries,Lego Jurassic World: The Indominus Escape,Lego Jurassic World: The Indominus Escape,2016,2016.0,0,24.0,"['Action', 'Adventure', 'Animation']",3,5.7,1194.0,5.0,1.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt6111502,tvSeries,Kickstarter Crap,Kickstarter Crap,2013,,1,,"['Comedy', 'Talk-Show']",2,8.4,1502.0,13.0,3.0,3.0,6.0,4.33,,,,,,not_found,,both
+tt6111552,tvSeries,Content Cop,Content Cop,2015,2025.0,0,20.0,"['Comedy', 'Crime', 'Talk-Show']",3,8.7,12569.0,15.0,4.0,2.0,8.0,3.75,,,,,,not_found,,both
+tt6115528,tvSeries,Bad Unboxing,Bad Unboxing,2014,2019.0,0,,"['Comedy', 'Reality-TV']",2,8.3,1929.0,28.0,2.0,7.0,21.0,14.0,,,,,,not_found,,both
+tt6148324,tvMiniSeries,Deutschland 86,Deutschland 86,2018,2018.0,0,47.0,"['Action', 'Drama', 'Thriller']",3,7.6,5792.0,10.0,1.0,10.0,10.0,10.0,,,,,,not_found,,both
+tt6159614,tvSeries,I Hate Everything: the Search for the Worst,I Hate Everything: the Search for the Worst,2014,,1,,"['Comedy', 'Talk-Show']",2,8.6,1916.0,46.0,6.0,1.0,15.0,7.67,,,,,,not_found,,both
+tt6205862,tvSeries,Inside Look: The People v. O.J. Simpson - American Crime Story,Inside Look: The People v. O.J. Simpson - American Crime Story,2016,2016.0,0,5.0,"['Documentary', 'Short']",2,8.4,27826.0,13.0,1.0,13.0,13.0,13.0,,,,,,not_found,,both
+tt6221482,tvSeries,Nelly and Sherihan,Nelly and Sherihan,2016,2016.0,0,30.0,['Comedy'],1,7.7,1456.0,30.0,1.0,30.0,30.0,30.0,,,,,,not_found,,both
+tt6322684,tvSeries,Initial D: Final Stage,Initial D: Final Stage,2014,2014.0,0,27.0,"['Action', 'Animation', 'Sport']",3,8.4,1235.0,4.0,1.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt6392930,tvSeries,Swar Shuaib,Swar Shuaib,2014,,1,20.0,['Talk-Show'],1,6.8,2947.0,36.0,3.0,12.0,12.0,12.0,,,,,,not_found,,both
+tt6416336,tvSeries,HowToBasic,HowToBasic,2011,,1,,['Comedy'],1,6.4,1076.0,240.0,15.0,1.0,140.0,16.0,,,,,,not_found,,both
+tt6427166,tvSeries,Descending Stories: Showa Genroku Rakugo Shinju,Shouwa Genroku Rakugo Shinjuu: Sukeroku Futatabi-hen,2017,2017.0,0,24.0,"['Animation', 'Drama']",2,8.4,1205.0,12.0,1.0,12.0,12.0,12.0,,,,,,not_found,,both
+tt6539688,tvSeries,Indie,Indie,2017,2017.0,0,,['Comedy'],1,4.9,1248.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt6556604,tvSeries,Miracle Star,Qi Qi Miao Le Xing,2014,2017.0,0,,"['Animation', 'Comedy', 'Family']",3,1.3,1441.0,3.0,1.0,3.0,3.0,3.0,,,,,,not_found,,both
+tt6608260,tvSeries,Srpski junaci srednjeg veka,Srpski junaci srednjeg veka,2017,2023.0,0,,['Documentary'],1,8.2,1073.0,30.0,3.0,10.0,10.0,10.0,,,,,,not_found,,both
+tt6714738,tvMiniSeries,Grand Prix Driver,Grand Prix Driver,2018,2018.0,0,,"['Documentary', 'Sport']",2,7.4,1371.0,4.0,1.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt6744198,tvSeries,Seven Bucks Digital Studios,Seven Bucks Digital Studios,2016,,1,11.0,['Short'],1,3.4,1109.0,108.0,2.0,51.0,57.0,54.0,,,,,,not_found,,both
+tt6791088,tvMiniSeries,Chrome,Chrome,2020,,1,31.0,"['Adventure', 'Sci-Fi']",2,4.6,2601.0,1.0,1.0,1.0,1.0,1.0,,,,,,not_found,,both
+tt6902574,tvSeries,h3h3Productions,h3h3Productions,2013,,1,15.0,['Comedy'],1,7.7,1496.0,13.0,3.0,1.0,8.0,4.33,,,,,,not_found,,both
+tt6982604,tvSeries,Sugar Pine 7,Alternative Lifestyle,2016,2019.0,0,,"['Comedy', 'Short']",2,9.0,1125.0,350.0,4.0,31.0,176.0,87.5,,,,,,not_found,,both
+tt7029396,tvSeries,SMG4,SuperMarioGlitchy4,2011,2025.0,0,,"['Action', 'Adventure', 'Animation']",3,8.0,1660.0,742.0,15.0,43.0,58.0,49.47,,,,,,not_found,,both
+tt7112160,tvMiniSeries,FLCL Progressive,FLCL Progressive,2018,2018.0,0,138.0,"['Action', 'Animation', 'Comedy']",3,5.8,1057.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt7137306,tvSeries,Life After Daesh,Life After Daesh,2017,2017.0,0,22.0,['Documentary'],1,5.7,1515.0,25.0,2.0,12.0,13.0,12.5,,,,,,not_found,,both
+tt7248250,tvSeries,VideoGameDunkey,VideoGameDunkey,2010,,1,,['Comedy'],1,9.0,1660.0,4.0,2.0,1.0,3.0,2.0,,,,,,not_found,,both
+tt7383658,tvSeries,Yeh Un Dinon Ki Baat Hai,Yeh Un Dinon Ki Baat Hai,2017,2019.0,0,20.0,"['Drama', 'Romance']",2,8.5,2449.0,497.0,1.0,497.0,497.0,497.0,,,,,,not_found,,both
+tt7467448,tvSeries,The Healer,The Healer,2017,,1,42.0,['Reality-TV'],1,7.0,1564.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt7549864,tvSeries,The IMDb Show,The IMDb Show,2017,,1,13.0,['Talk-Show'],1,6.2,2011.0,309.0,5.0,10.0,108.0,61.8,,,,,,not_found,,both
+tt7686464,tvMiniSeries,A Christmas Carol,A Christmas Carol,2019,2019.0,0,43.0,"['Drama', 'Fantasy']",2,7.3,14187.0,3.0,1.0,3.0,3.0,3.0,,,,,,not_found,,both
+tt7762954,tvSeries,Meri Durga,Meri Durga,2017,2018.0,0,,['Drama'],1,4.9,1039.0,384.0,1.0,384.0,384.0,384.0,,,,,,not_found,,both
+tt7784206,tvSeries,Sifra Despot,Sifra Despot,2018,2019.0,0,45.0,"['Comedy', 'Drama', 'Romance']",3,2.5,1091.0,70.0,1.0,70.0,70.0,70.0,,,,,,not_found,,both
+tt7845798,tvSeries,Die Trying,Die Trying,2018,,1,30.0,['Comedy'],1,6.7,1122.0,7.0,1.0,7.0,7.0,7.0,,,,,,not_found,,both
+tt7914040,tvSeries,The Floor,The Floor,2024,,1,43.0,['Game-Show'],1,7.6,1445.0,48.0,6.0,1.0,12.0,8.0,,,,,,not_found,,both
+tt8010592,tvSeries,Inside Look: The Assassination of Gianni Versace - American Crime Story,Inside Look: The Assassination of Gianni Versace - American Crime Story,2017,2018.0,0,3.0,"['Documentary', 'Short']",2,7.7,10853.0,11.0,1.0,11.0,11.0,11.0,,,,,,not_found,,both
+tt8077544,tvMiniSeries,All or Nothing: The Dallas Cowboys,All or Nothing: The Dallas Cowboys,2018,2018.0,0,50.0,"['Documentary', 'Sport']",2,7.6,1047.0,8.0,1.0,8.0,8.0,8.0,,,,,,not_found,,both
+tt8213522,tvSeries,Tokyo Ghoul: re,Tokyo Ghoul: re,2018,2018.0,0,24.0,"['Action', 'Animation', 'Drama']",3,6.5,14428.0,24.0,2.0,12.0,12.0,12.0,,,,,,not_found,,both
+tt8232636,tvMiniSeries,Cunk on Britain,Cunk on Britain,2016,2018.0,0,30.0,"['Comedy', 'History']",2,8.2,4813.0,5.0,1.0,5.0,5.0,5.0,,,,,,not_found,,both
+tt8427140,tvSeries,Into the Dark,Into the Dark,2018,2021.0,0,90.0,"['Drama', 'Fantasy', 'Horror']",3,6.4,5969.0,24.0,2.0,12.0,12.0,12.0,,,,,,not_found,,both
+tt8429428,tvSeries,Weekend Box Office,Weekend Box Office,2018,,1,1.0,"['News', 'Short']",2,7.9,1268.0,79.0,2.0,38.0,41.0,39.5,,,,,,not_found,,both
+tt8572232,tvSeries,Ralphthemoviemaker,Ralphthemoviemaker,2013,,1,,"['Comedy', 'Documentary', 'Fantasy']",3,8.6,2145.0,174.0,12.0,8.0,21.0,14.5,,,,,,not_found,,both
+tt8595740,tvSeries,Povesti COOL,Povesti COOL,2018,,1,60.0,"['Biography', 'News', 'Talk-Show']",3,8.4,3437.0,8.0,1.0,8.0,8.0,8.0,,,,,,not_found,,both
+tt8596744,tvSeries,IMDb Interviews,IMDb on the Scene - Interviews,2017,,1,,['Talk-Show'],1,6.1,1320.0,573.0,8.0,15.0,114.0,71.62,,,,,,not_found,,both
+tt8638066,tvSeries,Hollywood Insider,Hollywood Insider,2018,,1,,['Talk-Show'],1,3.1,1474.0,1122.0,16.0,32.0,102.0,70.12,,,,,,not_found,,both
+tt8760304,tvMiniSeries,Deutschland 89,Deutschland 89,2020,2020.0,0,50.0,"['Drama', 'Thriller']",2,7.7,3804.0,8.0,1.0,8.0,8.0,8.0,,,,,,not_found,,both
+tt8788222,tvSeries,Scott the Woz,Scott the Woz,2017,,1,,['Comedy'],1,9.2,1755.0,279.0,7.0,20.0,51.0,39.86,,,,,,not_found,,both
+tt8943942,tvSeries,Deweni Inima,Deweni Inima,2017,,1,,['Drama'],1,1.0,1427.0,2287.0,2.0,608.0,1679.0,1143.5,,,,,,not_found,,both
+tt9027566,tvMiniSeries,The Trial,The Trial,2017,2017.0,0,,"['Comedy', 'Crime']",2,9.0,1071.0,6.0,1.0,6.0,6.0,6.0,,,,,,not_found,,both
+tt9122526,tvSeries,IMDbrief,IMDbrief,2018,,1,3.0,"['News', 'Short']",2,6.6,1376.0,230.0,4.0,7.0,103.0,57.5,,,,,,not_found,,both
+tt9434592,tvSeries,Titu Talks,Titu Talks,2018,,1,,"['Comedy', 'Talk-Show']",2,8.7,3975.0,4.0,1.0,4.0,4.0,4.0,,,,,,not_found,,both
+tt9475088,tvMiniSeries,Vader: A Star Wars Theory Fan Series,Vader: A Star Wars Theory Fan Series,2018,,1,16.0,"['Action', 'Adventure', 'Fantasy']",3,8.6,5160.0,3.0,1.0,3.0,3.0,3.0,,,,,,not_found,,both
+tt9497882,tvSeries,Kaali,Kaali,2018,2020.0,0,35.0,['Thriller'],1,6.8,2186.0,16.0,2.0,8.0,8.0,8.0,,,,,,not_found,,both
+tt9566030,tvSeries,Pew News,Pew News,2018,2020.0,0,15.0,"['Comedy', 'News']",2,8.7,14716.0,48.0,2.0,5.0,43.0,24.0,,,,,,not_found,,both
+tt9621106,tvSeries,Meme Review,Meme Review,2017,2019.0,0,18.0,['Comedy'],1,8.5,8083.0,58.0,3.0,4.0,35.0,19.33,,,,,,not_found,,both
