@@ -55,6 +55,7 @@ Armazena os dados tratados e preparados para análise.
 Contém os notebooks de análise exploratória e modelagem.
 
 * `01_imdb_universe_analysis.ipynb`: notebook principal com análises preliminares do universo de séries, incluindo estatísticas descritivas, análise temporal, concentração de engajamento e exploração inicial de hipóteses
+* `02_imdb_sintatic_analysis.ipynb`: notebook para análise aprofundada do universo de séries, incluindo modelagem estatística e análise de variáveis explicativas, com base mais enxuta (WIP)
 
 ### `scripts/`
 

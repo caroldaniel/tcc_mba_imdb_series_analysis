@@ -1,0 +1,6 @@
+Modelo,R2,R2_ajustado,AIC,BIC,N
+Modelo 1: Rating,0.066,0.066,13854.577,13868.736,8775
+Modelo 2: Rating + Ano,0.067,0.066,13847.958,13869.197,8775
+Modelo 3: Estrutural,0.088,0.087,13652.633,13702.191,8775
+Modelo 4A: Contextual principal,0.319,0.317,11133.875,11325.026,8775
+Modelo 5: Interação temporal,0.32,0.318,11113.957,11312.188,8775
